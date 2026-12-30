@@ -1,5 +1,6 @@
 # Rag Jootis Support Assistant
 
+🎥 **Live Demo:** [Watch Rag Jootis Support Assistant in Action](https://lnkd.in/p/d6CWtKsU)
 An animated **Streamlit** customer-support chatbot powered by **Gemini (`gemini-3.5-flash-lite`)** featuring live tool calling, strict policy grounding, and safety guardrails.
 
 ### Key Features
